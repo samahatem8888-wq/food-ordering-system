@@ -1,0 +1,4 @@
+*.class
+out/
+menu.txt
+*.log

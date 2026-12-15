@@ -1,0 +1,5 @@
+FOOD,Cheeseburger,5.50,true
+FOOD,Chicken Wrap,4.25,true
+FOOD,French Fries,2.00,true
+DRINK,Cola,1.50,true,true
+DRINK,Tea,1.00,false,true
